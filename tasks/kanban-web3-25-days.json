@@ -1,0 +1,152 @@
+[
+  {
+    "day": 1,
+    "date": "2026-09-26",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: assistir Aula 05 e ajustar testes sCrypt",
+    "priority": "medium"
+  },
+  {
+    "day": 2,
+    "date": "2026-09-27",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: organizar notas dos testes sCrypt",
+    "priority": "medium"
+  },
+  {
+    "day": 3,
+    "date": "2026-09-28",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: refazer um teste sCrypt do zero",
+    "priority": "medium"
+  },
+  {
+    "day": 4,
+    "date": "2026-09-29",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: revisar erros e dependencias sCrypt",
+    "priority": "medium"
+  },
+  {
+    "day": 5,
+    "date": "2026-09-30",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: fechar resumo pratico de sCrypt",
+    "priority": "medium"
+  },
+  {
+    "day": 6,
+    "date": "2026-10-01",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: estudar testes do contador BVM",
+    "priority": "medium"
+  },
+  {
+    "day": 7,
+    "date": "2026-10-02",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: estudar deploy do contador BVM",
+    "priority": "medium"
+  },
+  {
+    "day": 8,
+    "date": "2026-10-03",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: preparar frontend HelloWorld sCrypt",
+    "priority": "medium"
+  },
+  {
+    "day": 9,
+    "date": "2026-10-04",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: aplicar ajustes Linux do HelloWorld",
+    "priority": "medium"
+  },
+  {
+    "day": 10,
+    "date": "2026-10-05",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: rodar frontend HelloWorld sCrypt",
+    "priority": "medium"
+  },
+  {
+    "day": 11,
+    "date": "2026-10-06",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: revisar integracao HelloWorld no frontend",
+    "priority": "medium"
+  },
+  {
+    "day": 12,
+    "date": "2026-10-07",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: checkpoint do HelloWorld",
+    "priority": "medium"
+  },
+  {
+    "day": 13,
+    "date": "2026-10-08",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: preparar contrato Par ou Impar com HardHat",
+    "priority": "medium"
+  },
+  {
+    "day": 14,
+    "date": "2026-10-09",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: configurar HardHat do jogo Par ou Impar",
+    "priority": "medium"
+  },
+  {
+    "day": 15,
+    "date": "2026-10-10",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: rodar testes HardHat do jogo Par ou Impar",
+    "priority": "medium"
+  },
+  {
+    "day": 16,
+    "date": "2026-10-11",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: estudar deploy do jogo Par ou Impar",
+    "priority": "medium"
+  },
+  {
+    "day": 17,
+    "date": "2026-10-12",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: criar frontend do jogo Par ou Impar",
+    "priority": "medium"
+  },
+  {
+    "day": 18,
+    "date": "2026-10-13",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: conectar frontend ao contrato Par ou Impar",
+    "priority": "medium"
+  },
+  {
+    "day": 19,
+    "date": "2026-10-14",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: testar jogo Par ou Impar na interface",
+    "priority": "medium"
+  },
+  {
+    "day": 20,
+    "date": "2026-10-15",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: comparar BVM, EVM e SVM",
+    "priority": "medium"
+  },
+  {
+    "day": 21,
+    "date": "2026-10-16",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: revisar blockchain como armazenamento distribuido",
+    "priority": "medium"
+  },
+  {
+    "day": 22,
+    "date": "2026-10-17",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: revisar fluxo completo contrato-teste-deploy-frontend",
+    "priority": "medium"
+  },
+  {
+    "day": 23,
+    "date": "2026-10-18",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: montar rascunho de entrega ou apresentacao",
+    "priority": "high"
+  },
+  {
+    "day": 24,
+    "date": "2026-10-19",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: revisar entrega e evidencias",
+    "priority": "high"
+  },
+  {
+    "day": 25,
+    "date": "2026-10-20",
+    "title": "Web3 e Aplicacoes Descentralizadas em Blockchain: fechar plano de estudo de 25 dias",
+    "priority": "high"
+  }
+]
