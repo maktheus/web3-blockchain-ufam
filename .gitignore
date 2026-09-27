@@ -1,0 +1,10 @@
+reports/pdf/*.aux
+reports/pdf/*.log
+reports/pdf/*.out
+reports/pdf/*.toc
+reports/pdf/*.fls
+reports/pdf/*.fdb_latexmk
+reports/texmf-var/
+node_modules/
+.env
+*.local

@@ -1,0 +1,35 @@
+% Resumo pratico para inclusao em documento LaTeX.
+
+\subsection{Bloco de frontends React}
+
+\paragraph{Objetivo.}
+O bloco de frontends React teve como objetivo conectar aplicacoes web a
+contratos inteligentes estudados na disciplina. Foram organizados dois roteiros
+praticos: um frontend para o contrato HelloWorld em sCrypt e um frontend para o
+jogo Par ou Impar em EVM.
+
+\paragraph{Frontend HelloWorld em sCrypt.}
+No caso do HelloWorld sCrypt, o roteiro parte da criacao de um projeto React,
+segue com a inicializacao do ambiente sCrypt, compilacao do contrato e
+organizacao dos artifacts usados pela interface. A validacao esperada inclui a
+aplicacao aberta no navegador, o terminal sem erro bloqueante e a descricao do
+caminho entre a acao do usuario e a chamada ao contrato.
+
+\paragraph{Frontend Par ou Impar em EVM.}
+No caso do Par ou Impar, o roteiro enfatiza a integracao Web3 com um contrato
+EVM. A interface deve conhecer a ABI, o endereco do contrato, a rede utilizada e
+a conta conectada ao provider. O fluxo esperado envolve conectar a carteira,
+selecionar a jogada, enviar a chamada ao contrato e apresentar o resultado,
+hash de transacao ou mensagem de erro compreensivel.
+
+\paragraph{Evidencias.}
+As evidencias foram padronizadas em um template comum contendo ambiente,
+comandos executados, configuracoes usadas, prints, logs, problemas encontrados
+e conclusao. Essa padronizacao facilita a comparacao entre os dois frontends e
+ajuda a separar problemas de ambiente, problemas de compilacao e problemas
+reais de integracao com contratos.
+
+\paragraph{Risco principal.}
+O risco tecnico mais comum e a divergencia entre ABI, artifact, endereco de
+contrato e rede configurada no frontend. Cada execucao deve registrar esses
+quatro itens para tornar a validacao reprodutivel.

@@ -1,0 +1,149 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{listings}
+
+\geometry{margin=2.5cm}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue
+}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  columns=fullflexible
+}
+
+\title{Web3 e Aplicacoes Descentralizadas em Blockchain\\Plano de Execucao e Evidencias}
+\author{Matheus Serrao Uchoa}
+\date{26 de setembro de 2026}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Objetivo}
+
+Este documento consolida o plano de execucao da materia Web3 e Aplicacoes Descentralizadas em Blockchain. O objetivo e transformar as aulas, comandos, checklists e evidencias em um material unico para acompanhar a execucao tecnica e preparar uma entrega ou apresentacao.
+
+\section{Escopo}
+
+O plano cobre quatro trilhas principais:
+
+\begin{itemize}[leftmargin=*]
+  \item smart contracts em Bitcoin com sCrypt;
+  \item testes, contador e deploy BVM;
+  \item contrato Par ou Impar com HardHat/EVM;
+  \item frontends React para interacao com contratos.
+\end{itemize}
+
+As datas do plano sao prazos internos de estudo e producao. Prazos oficiais devem sempre ser confirmados no Classroom atual.
+
+\section{Plano de 25 dias}
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{8.5cm}}
+\textbf{Dia} & \textbf{Data} & \textbf{Atividade} \\
+\hline
+1 & 2026-09-26 & Assistir Aula 05 e ajustar testes sCrypt. \\
+2 & 2026-09-27 & Organizar notas dos testes sCrypt. \\
+3 & 2026-09-28 & Refazer um teste sCrypt do zero. \\
+4 & 2026-09-29 & Revisar erros e dependencias sCrypt. \\
+5 & 2026-09-30 & Fechar resumo pratico de sCrypt. \\
+6 & 2026-10-01 & Estudar testes do contador BVM. \\
+7 & 2026-10-02 & Estudar deploy do contador BVM. \\
+8 & 2026-10-03 & Preparar frontend HelloWorld sCrypt. \\
+9 & 2026-10-04 & Aplicar ajustes Linux do HelloWorld. \\
+10 & 2026-10-05 & Rodar frontend HelloWorld sCrypt. \\
+11 & 2026-10-06 & Revisar integracao HelloWorld no frontend. \\
+12 & 2026-10-07 & Checkpoint do HelloWorld. \\
+13 & 2026-10-08 & Preparar contrato Par ou Impar com HardHat. \\
+14 & 2026-10-09 & Configurar HardHat do jogo Par ou Impar. \\
+15 & 2026-10-10 & Rodar testes HardHat do jogo Par ou Impar. \\
+16 & 2026-10-11 & Estudar deploy do jogo Par ou Impar. \\
+17 & 2026-10-12 & Criar frontend do jogo Par ou Impar. \\
+18 & 2026-10-13 & Conectar frontend ao contrato Par ou Impar. \\
+19 & 2026-10-14 & Testar jogo Par ou Impar na interface. \\
+20 & 2026-10-15 & Comparar BVM, EVM e SVM. \\
+21 & 2026-10-16 & Revisar blockchain como armazenamento distribuido. \\
+22 & 2026-10-17 & Revisar fluxo completo contrato-teste-deploy-frontend. \\
+23 & 2026-10-18 & Montar rascunho de entrega ou apresentacao. \\
+24 & 2026-10-19 & Revisar entrega e evidencias. \\
+25 & 2026-10-20 & Fechar plano de estudo de 25 dias. \\
+\end{longtable}
+
+\section{sCrypt e BVM}
+
+\input{projects/scrypt-bvm/docs/resumo-latex.tex}
+
+\section{HardHat e EVM}
+
+\input{projects/hardhat-evm-odd-even/docs/latex-summary.tex}
+
+\section{Frontends React}
+
+\input{projects/react-frontends/docs/resumo-para-latex.tex}
+
+\section{Comandos principais}
+
+\subsection{sCrypt}
+
+\begin{lstlisting}[language=bash]
+mocha --no-config -r ts-node/register --timeout 40000
+\end{lstlisting}
+
+\subsection{Frontend HelloWorld sCrypt}
+
+\begin{lstlisting}[language=bash]
+npx create-react-app@latest helloworld --template typescript
+cd helloworld
+npx scrypt-cli@latest init
+npx scrypt-cli@latest compile
+npm start
+\end{lstlisting}
+
+\subsection{HardHat}
+
+\begin{lstlisting}[language=bash]
+mkdir oddoreven
+cd oddoreven
+npm init -y
+npm install hardhat
+npx hardhat --init
+npm i dotenv
+npx hardhat compile
+npx hardhat test --network hardhatMainnet
+\end{lstlisting}
+
+\subsection{Frontend Par ou Impar}
+
+\begin{lstlisting}[language=bash]
+npx create-react-app@latest oddorevenfrontend --template typescript
+cd oddorevenfrontend
+npm install react-router-dom
+npm install web3
+npm start
+\end{lstlisting}
+
+\section{Criterios de fechamento}
+
+\begin{itemize}[leftmargin=*]
+  \item O ambiente deve estar documentado.
+  \item Cada trilha deve ter evidencias de execucao ou notas do bloqueio encontrado.
+  \item Comandos funcionais devem estar registrados.
+  \item Entrega ou apresentacao deve conter objetivo, ambiente, passos, resultados e dificuldades.
+  \item O Classroom atual deve ser consultado antes de qualquer submissao final.
+\end{itemize}
+
+\end{document}
