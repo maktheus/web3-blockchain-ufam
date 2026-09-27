@@ -4,6 +4,10 @@ reports/pdf/*.out
 reports/pdf/*.toc
 reports/pdf/*.fls
 reports/pdf/*.fdb_latexmk
+reports/activities/pdf/*.aux
+reports/activities/pdf/*.log
+reports/activities/pdf/*.out
+reports/activities/pdf/*.toc
 reports/texmf-var/
 node_modules/
 .env
