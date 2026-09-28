@@ -19,6 +19,7 @@ Completar, em 25 dias, o roteiro pratico baseado nas aulas atuais e na oferta an
 
 ## Estrutura
 
+- `app/`, `components/`, `data/`: aulas interativas em Next.js.
 - `docs/plan-25-days.md`: plano diario de execucao.
 - `docs/classroom-2025-map.md`: mapa da oferta anterior usado como roteiro provavel.
 - `docs/commands.md`: comandos citados nas aulas e avisos.
@@ -30,6 +31,34 @@ Completar, em 25 dias, o roteiro pratico baseado nas aulas atuais e na oferta an
 - `tasks/kanban-web3-25-days.json`: tarefas estruturadas do plano.
 
 ## Como usar
+
+### Aulas interativas
+
+Site publicado: https://maktheus.github.io/web3-blockchain-ufam/
+
+Links diretos:
+
+- Aula 1: https://maktheus.github.io/web3-blockchain-ufam/aulas/smart-contracts-scrypt/
+- Aula 2: https://maktheus.github.io/web3-blockchain-ufam/aulas/testes-e-deploy-bvm/
+- Aula 3: https://maktheus.github.io/web3-blockchain-ufam/aulas/frontend-helloworld-scrypt/
+- Aula 4: https://maktheus.github.io/web3-blockchain-ufam/aulas/hardhat-evm-par-ou-impar/
+- Aula 5: https://maktheus.github.io/web3-blockchain-ufam/aulas/frontend-web3-par-ou-impar/
+- Aula 6: https://maktheus.github.io/web3-blockchain-ufam/aulas/comparativo-bvm-evm-svm/
+
+Rodar localmente:
+
+```bash
+npm install
+npm run dev
+```
+
+Build estatico para GitHub Pages:
+
+```bash
+NEXT_PUBLIC_BASE_PATH=/web3-blockchain-ufam npm run build
+```
+
+### Plano de estudo
 
 1. Abra `docs/plan-25-days.md`.
 2. Execute o dia atual.
