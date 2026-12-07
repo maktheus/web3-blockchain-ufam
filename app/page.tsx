@@ -20,6 +20,9 @@ export default function Home() {
               <a className="secondaryButton" href="#aulas">
                 Ver aulas
               </a>
+              <a className="secondaryButton" href="https://github.com/maktheus/web3-blockchain-ufam/blob/51e7c6fdc85ed2cf01e1c1fd7feccef454a8be3a/reports/pdf/relatorio-projetos-web3.pdf">
+                Relatório original (PDF)
+              </a>
             </div>
           </div>
           <div className="chainStage" aria-label="Animacao de blocos conectados">
