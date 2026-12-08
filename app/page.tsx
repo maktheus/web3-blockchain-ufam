@@ -8,20 +8,20 @@ export default function Home() {
         <div className="heroGrid">
           <div>
             <p className="eyebrow">Web3 e Aplicacoes Descentralizadas</p>
-            <h1>Aulas interativas para estudar blockchain na pratica</h1>
+            <h1>Relatório de Web3 e aulas interativas</h1>
             <p className="heroText">
-              Um roteiro visual baseado no plano de 25 dias do repo: contratos sCrypt, BVM,
-              frontends React/Web3, HardHat/EVM e comparacao BVM x EVM x SVM.
+              O relatório original reúne 39 páginas de implementação, testes e evidências
+              em BVM, EVM e SVM. As aulas abaixo mostram os projetos na prática.
             </p>
             <div className="heroActions">
-              <Link className="primaryButton" href={`/aulas/${lessons[0].slug}`}>
-                Comecar aula 1
+              <a className="primaryButton" href="https://github.com/maktheus/web3-blockchain-ufam/blob/51e7c6fdc85ed2cf01e1c1fd7feccef454a8be3a/reports/pdf/relatorio-projetos-web3.pdf">
+                Abrir relatório original (PDF)
+              </a>
+              <Link className="secondaryButton" href={`/aulas/${lessons[0].slug}`}>
+                Começar aula 1
               </Link>
               <a className="secondaryButton" href="#aulas">
                 Ver aulas
-              </a>
-              <a className="secondaryButton" href="https://github.com/maktheus/web3-blockchain-ufam/blob/51e7c6fdc85ed2cf01e1c1fd7feccef454a8be3a/reports/pdf/relatorio-projetos-web3.pdf">
-                Relatório original (PDF)
               </a>
             </div>
           </div>
